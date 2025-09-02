@@ -18,8 +18,9 @@ void loop() {
   Serial.println();
   delay(100);
 
-  analogRead();
-  FastLED.show();
+
+monPixel = CRGB(maLectureAnalogique*255 / 4095, 0, 0);
+FastLED.show();
 
   /*if (maLectureAnalogique > 2000) {
     monPixel = CRGB(193, 84, 255);
@@ -29,6 +30,5 @@ void loop() {
   }
 */
 
-  
 }
 
